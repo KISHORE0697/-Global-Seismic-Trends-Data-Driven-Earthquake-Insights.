@@ -1,0 +1,13 @@
+python scripts/extract_earthquake_data.py
+
+
+
+python notebooks/earthquake_analysis.py
+
+
+
+- now date, end date.
+
+streamlit
+
+streamlit run streamlit_app/app.py
